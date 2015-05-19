@@ -1,5 +1,5 @@
 <html>
 <body>
-<p style="color: red">SWAG</p>
+<p>SWAG</p>
 </body>
 </html>
